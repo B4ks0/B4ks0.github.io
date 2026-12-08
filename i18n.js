@@ -44,7 +44,7 @@ window.GH_ID = {
  "t40": "Beranda rumah sakit, direktori dokter, pemesanan janji temu daring berdasarkan jadwal mingguan setiap dokter, serta dasbor admin untuk dokter, jadwal, slideshow, dan berita. Didemonstrasikan kepada tim rumah sakit selama magang.",
  "t41": "Penulis kedua.",
  "t42": "Penulis ketiga.",
- "t43": "Daftar lengkap tersedia di <a href=\"https://scholar.google.com/citations?hl=en&amp;user=cnd0BbwAAAAJ\" target=\"_blank\" rel=\"noopener noreferrer\">profil Google Scholar</a> saya.",
+ "t43": "Daftar lengkap tersedia di <a href=\"https://scholar.google.com/citations?hl=en&amp;user=cnd0BbwAAAAJ\" target=\"_blank\" rel=\"noopener noreferrer\">profil Google Scholar</a> dan <a href=\"https://orcid.org/0009-0007-8290-1644\" target=\"_blank\" rel=\"noopener noreferrer\">ORCID</a> saya.",
  "t44": "Saya juga menulis tentang membangun teknologi untuk pendidikan dan kesehatan di <a href=\"https://medium.com/@josuatambanaung\" target=\"_blank\" rel=\"noopener noreferrer\">Medium</a>.",
  "t45": "Saya menerima proyek lepas untuk sekolah, lembaga kursus, dan klinik:",
  "t46": "<strong>Situs web profil</strong>: program atau layanan, formulir kontak, dan lokasi, nyaman dibaca di ponsel.",
