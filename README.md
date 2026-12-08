@@ -9,6 +9,7 @@ Put your own images in `assets/projects/` using these names:
 - `grovehill.png`
 - `rs-gunung-maria.png`
 - `prenament.png`
+- `ct-thesis.png`
 
 A size of **1200 × 750 pixels** works well. PNG or JPG is fine; if you use JPG, change that image's filename in `index.html`. Blur any student, patient, parent, or staff personal data before adding screenshots. If an image is missing, the site shows a designed placeholder.
 
