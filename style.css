@@ -83,3 +83,56 @@ p{margin:0 0 1.1em}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 .avatar{object-fit:cover}
+
+/* Hire me */
+.nav-hire{margin-left:auto;padding:5px 14px;border:1px solid #bbb;border-radius:3px;color:#333!important}
+.nav-hire:hover{border-color:#333}
+.nav{flex:1}
+.hire-form{border:1px solid var(--line);border-radius:4px;padding:20px;margin:0 0 1.1em}
+.field-row{display:grid;grid-template-columns:1fr 1fr;gap:0 18px}
+.field{margin-bottom:14px}
+.field label{display:block;font-size:.85rem;font-weight:600;margin-bottom:4px;color:var(--heading)}
+.optional{font-weight:400;color:var(--muted)}
+.field input,.field select,.field textarea{width:100%;font:inherit;font-size:.95rem;padding:8px 10px;border:1px solid #ccc;border-radius:3px;background:#fff;color:var(--text)}
+.field textarea{resize:vertical}
+.field input:focus,.field select:focus,.field textarea:focus{outline:2px solid var(--link);outline-offset:0;border-color:var(--link)}
+.field [aria-invalid="true"]{border-color:#b3261e}
+.form-error{color:#b3261e;font-size:.9rem;margin:0 0 12px}
+.form-actions{display:flex;align-items:center;gap:8px 16px;flex-wrap:wrap}
+.btn{font:inherit;font-size:.95rem;padding:8px 18px;border:1px solid #333;border-radius:3px;background:#333;color:#fff;cursor:pointer}
+.btn:hover{background:#111}
+.form-note{font-size:.8rem;color:var(--muted)}
+.hire-alt{font-size:.95rem}
+@media(max-width:700px){.field-row{grid-template-columns:1fr}.nav-hire{margin:0;border:0;border-top:1px solid #f0f0f0;border-radius:0;font-weight:600}}
+
+/* Language switch */
+.lang-switch{display:flex;border:1px solid #ccc;border-radius:3px;overflow:hidden;flex:none}
+.lang-switch button{font:inherit;font-size:.75rem;font-weight:600;padding:4px 9px;border:0;background:#fff;color:#777;cursor:pointer}
+.lang-switch button+button{border-left:1px solid #ccc}
+.lang-switch button[aria-pressed="true"]{background:#555;color:#fff}
+.masthead-inner .nav{order:1}.masthead-inner .lang-switch{order:2}.masthead-inner .menu-toggle{order:3}
+@media(max-width:700px){.masthead-inner .lang-switch{margin-left:auto}.menu-toggle{margin-left:0}}
+
+/* CV page */
+.cv-head{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:.6em}
+.cv-head h1{margin:0}
+.btn-light{background:#fff;color:#333}
+.btn-light:hover{background:#f3f3f3;color:#111}
+.cv .cv-item{margin-bottom:16px}
+.cv .cv-item ul{margin:6px 0 0;padding-left:1.2em;font-size:.95rem}
+.cv .cv-item li{margin-bottom:3px}
+.print-only{display:none}
+@media print{
+  @page{margin:16mm}
+  body{font-size:11pt;line-height:1.45}
+  .masthead,.sidebar,.site-footer,.skip-link,.cv-head .btn{display:none!important}
+  .layout{display:block;padding:0}
+  .wrap{max-width:none;padding:0}
+  .print-only{display:block;font-size:9.5pt;color:#444}
+  .cv-head h1::before{content:"Josua Setdefit Tambanaung — "}
+  .content h2{margin:1.2em 0 .5em;break-after:avoid}
+  .cv-item{break-inside:avoid}
+  a{color:inherit;text-decoration:none}
+}
+.nav{align-items:center}
+@media print{.cv-head h1{font-size:17pt}}

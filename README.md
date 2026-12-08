@@ -21,4 +21,4 @@ For the homepage URL `https://B4ks0.github.io/`, the GitHub repository must be n
 
 ## Edit the site
 
-Open `index.html` to change text, links, and case studies. Change colors, spacing, and typography in `style.css`. `script.js` controls the mobile menu and the footer year. No build step is needed.
+Open `index.html` to change text, links, and case studies. Change colors, spacing, and typography in `style.css`. `cv.html` is the CV page; its "Download PDF" button prints it with a print-only layout. `script.js` controls the mobile menu, the footer year, the Hire me form (it opens the visitor's email app; no server needed), and the EN/ID language switch. English text lives in the HTML; Indonesian translations live in `i18n.js`, keyed by each element's `data-i18n` attribute. When you change English text, update the matching entry in `i18n.js`. No build step is needed.

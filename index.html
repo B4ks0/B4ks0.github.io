@@ -13,23 +13,27 @@
   <meta name="twitter:card" content="summary">
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <link rel="stylesheet" href="style.css">
+  <script src="i18n.js" defer></script>
   <script src="script.js" defer></script>
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"Person","name":"Josua Setdefit Tambanaung","alternateName":"Josh Tambanaung","jobTitle":"Web Developer","email":"mailto:josuatambanaung@gmail.com","affiliation":{"@type":"CollegeOrUniversity","name":"Universitas Negeri Manado"},"homeLocation":{"@type":"Place","name":"North Sulawesi, Indonesia"},"sameAs":["https://github.com/B4ks0","https://scholar.google.com/citations?user=cnd0BbwAAAAJ","https://www.linkedin.com/in/josua-setdefit-tambanaung-a8951b314","https://medium.com/@josuatambanaung","http://www.fiverr.com/s/61X941N","https://grovehill.co.id"]}
   </script>
 </head>
 <body>
-  <a class="skip-link" href="#main">Skip to content</a>
+  <a class="skip-link" href="#main" data-i18n="t0">Skip to content</a>
 
   <header class="masthead">
     <div class="wrap masthead-inner">
       <a class="site-title" href="./">Josua Setdefit Tambanaung</a>
+      <div class="lang-switch" role="group" aria-label="Language"><button type="button" data-lang="en" aria-pressed="true">EN</button><button type="button" data-lang="id" aria-pressed="false">ID</button></div>
       <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open navigation menu"><span></span><span></span><span></span></button>
       <nav id="primary-nav" class="nav" aria-label="Main">
-        <a href="#projects">Projects</a>
-        <a href="#publications">Publications</a>
-        <a href="#services">Services</a>
-        <a href="#contact">Contact</a>
+        <a href="#projects" data-i18n="t1">Projects</a>
+        <a href="#publications" data-i18n="t2">Publications</a>
+        <a href="#services" data-i18n="t3">Services</a>
+        <a href="cv.html">CV</a>
+        <a href="#contact" data-i18n="t4">Contact</a>
+        <a class="nav-hire" href="#hire" data-i18n="t5">Hire me</a>
       </nav>
     </div>
   </header>
@@ -39,10 +43,10 @@
       <div class="avatar" aria-hidden="true">JT</div>
       <div class="profile-text">
         <h2 class="profile-name">Josua Setdefit Tambanaung</h2>
-        <p class="profile-bio">Informatics student at Universitas Negeri Manado; founder of Grovehill &amp; Co</p>
+        <p class="profile-bio" data-i18n="t6">Informatics student at Universitas Negeri Manado; founder of Grovehill &amp; Co</p>
       </div>
       <ul class="profile-links">
-        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>North Sulawesi, Indonesia</li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg><span data-i18n="loc">North Sulawesi, Indonesia</span></li>
         <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="1"/><path d="m3 7 9 6 9-6"/></svg><a href="mailto:josuatambanaung@gmail.com">Email</a></li>
         <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4 1.5-4-2-6-2.5m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12 12 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg><a href="https://github.com/B4ks0" target="_blank" rel="noopener noreferrer">GitHub</a></li>
         <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="1"/><path d="M8 10v7M8 7v.01M12 17v-4a2 2 0 0 1 4 0v4M12 10v7"/></svg><a href="https://www.linkedin.com/in/josua-setdefit-tambanaung-a8951b314" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
@@ -56,89 +60,126 @@
     <main id="main" class="content">
       <h1>Josua Setdefit Tambanaung</h1>
 
-      <p>I am a final-year student in the Bachelor's Program in Informatics at Universitas Negeri Manado (GPA 3.74/4.00). Before Informatics, I studied Nursing at STIKes Gunung Maria Tomohon, which shapes the kind of software I build: tools for schools, course centers, and health services.</p>
+      <p data-i18n="t7">I am a final-year student in the Bachelor's Program in Informatics at Universitas Negeri Manado (GPA 3.74/4.00). Before Informatics, I studied Nursing at STIKes Gunung Maria Tomohon, which shapes the kind of software I build: tools for schools, course centers, and health services.</p>
 
-      <p>I founded <a href="https://grovehill.co.id" target="_blank" rel="noopener noreferrer">Grovehill &amp; Co</a>, an English course center in North Sulawesi, where I am the primary instructor. I also built and maintain its website and learning platform, which students and parents use every day.</p>
+      <p data-i18n="t8">I founded <a href="https://grovehill.co.id" target="_blank" rel="noopener noreferrer">Grovehill &amp; Co</a>, an English course center in North Sulawesi, where I am the primary instructor. I also built and maintain its website and learning platform, which students and parents use every day.</p>
 
-      <p>I build web applications with AI coding agents (Claude Code, OpenAI Codex). I define the structure of each project, from the database to the user interface, then test every feature in the browser before it goes live. I am open about this way of working with everyone I build for.</p>
+      <p data-i18n="t9">I build web applications with AI coding agents (Claude Code, OpenAI Codex). I define the structure of each project, from the database to the user interface, then test every feature in the browser before it goes live. I am open about this way of working with everyone I build for.</p>
 
-      <p>My undergraduate thesis evaluates CNN models for brain CT image classification, with a focus on auditing dataset quality before trusting model accuracy.</p>
+      <p data-i18n="t10">My undergraduate thesis evaluates CNN models for brain CT image classification, with a focus on auditing dataset quality before trusting model accuracy.</p>
 
       <div class="two-col">
         <section aria-labelledby="experience-title">
-          <h2 id="experience-title">Experience</h2>
+          <h2 id="experience-title" data-i18n="t11">Experience</h2>
           <ol class="timeline">
-            <li class="entry"><div class="entry-head"><h3>Founder &amp; English Instructor</h3><span class="date">Aug 2024 – now</span></div><p class="place">Grovehill &amp; Co, Bitung</p></li>
-            <li class="entry"><div class="entry-head"><h3>IT Member, PKM BIMA Team</h3><span class="date">Jul 2026 – Dec 2026</span></div><p class="place">PRENAMENT project, Tomohon</p></li>
-            <li class="entry"><div class="entry-head"><h3>MBKM Intern, Hospital IT</h3><span class="date">2026</span></div><p class="place">RS Gunung Maria, Tomohon</p></li>
-            <li class="entry"><div class="entry-head"><h3>English Tutor (part-time)</h3><span class="date">Aug 2022 – Dec 2026</span></div><p class="place">Smart College, Bitung</p></li>
+            <li class="entry"><div class="entry-head"><h3 data-i18n="t13">Founder &amp; English Instructor</h3><span class="date" data-i18n="t14">Aug 2024 – now</span></div><p class="place">Grovehill &amp; Co, Bitung</p></li>
+            <li class="entry"><div class="entry-head"><h3 data-i18n="t15">IT Member, PKM BIMA Team</h3><span class="date" data-i18n="t16">Jul 2026 – Dec 2026</span></div><p class="place" data-i18n="t17">PRENAMENT project, Tomohon</p></li>
+            <li class="entry"><div class="entry-head"><h3 data-i18n="t18">MBKM Intern, Hospital IT</h3><span class="date">2026</span></div><p class="place">RS Gunung Maria, Tomohon</p></li>
+            <li class="entry"><div class="entry-head"><h3 data-i18n="t19">English Tutor (part-time)</h3><span class="date" data-i18n="t20">Aug 2022 – Dec 2026</span></div><p class="place">Smart College, Bitung</p></li>
           </ol>
         </section>
         <section aria-labelledby="education-title">
-          <h2 id="education-title">Education</h2>
+          <h2 id="education-title" data-i18n="t12">Education</h2>
           <ol class="timeline">
-            <li class="entry"><div class="entry-head"><h3>B.Sc. in Informatics</h3><span class="date">Aug 2023 – 2027 (exp.)</span></div><p class="place">Universitas Negeri Manado</p></li>
-            <li class="entry"><div class="entry-head"><h3>Bachelor's Program in Nursing</h3><span class="date">On leave</span></div><p class="place">STIKes Gunung Maria Tomohon</p></li>
+            <li class="entry"><div class="entry-head"><h3 data-i18n="t21">B.Sc. in Informatics</h3><span class="date" data-i18n="t22">Aug 2023 – 2027 (exp.)</span></div><p class="place">Universitas Negeri Manado</p></li>
+            <li class="entry"><div class="entry-head"><h3 data-i18n="t23">Bachelor's Program in Nursing</h3><span class="date" data-i18n="t24">On leave</span></div><p class="place">STIKes Gunung Maria Tomohon</p></li>
           </ol>
         </section>
       </div>
 
       <section id="projects" aria-labelledby="projects-title">
-        <h2 id="projects-title">Projects</h2>
+        <h2 id="projects-title" data-i18n="t1">Projects</h2>
 
         <article class="project">
-          <div class="entry-head"><h3>Grovehill &amp; Co Learning Platform</h3><span class="date">2024 – now</span></div>
-          <p class="place">Founder and developer · Live, in daily use</p>
-          <p>A public website, a learning platform, and a parent portal with student and parent logins, progress reports, and an admin dashboard. It replaced class records and parent updates that were handled on paper and WhatsApp, and is used by 46 students across 4 classes.</p>
-          <p class="meta">Django · Laravel · MySQL · Hostinger — <a href="https://grovehill.co.id" target="_blank" rel="noopener noreferrer">Website</a> · <a href="https://github.com/B4ks0/grovehill-lengkap" target="_blank" rel="noopener noreferrer">Source code</a></p>
+          <div class="entry-head"><h3 data-i18n="t25">Grovehill &amp; Co Learning Platform</h3><span class="date" data-i18n="t26">2024 – now</span></div>
+          <p class="place" data-i18n="t27">Founder and developer · Live, in daily use</p>
+          <p data-i18n="t28">A public website, a learning platform, and a parent portal with student and parent logins, progress reports, and an admin dashboard. It replaced class records and parent updates that were handled on paper and WhatsApp, and is used by 46 students across 4 classes.</p>
+          <p class="meta" data-i18n="t29">Django · Laravel · MySQL · Hostinger — <a href="https://grovehill.co.id" target="_blank" rel="noopener noreferrer">Website</a> · <a href="https://github.com/B4ks0/grovehill-lengkap" target="_blank" rel="noopener noreferrer">Source code</a></p>
         </article>
 
         <article class="project">
-          <div class="entry-head"><h3>Brain CT Dataset and CNN Evaluation</h3><span class="date">2026</span></div>
-          <p class="place">Undergraduate thesis, Universitas Negeri Manado · Research in progress</p>
-          <p>High scores on public brain CT datasets can hide data quality issues and patterns unrelated to clinical diagnosis. I built an evaluation workflow that audits image metadata and visual similarity, groups related images before splitting the data, and compares CNN models under two preprocessing conditions. This is research, not a clinical diagnostic tool.</p>
-          <p class="meta">Python · TensorFlow · Medical image analysis</p>
+          <div class="entry-head"><h3 data-i18n="t30">Brain CT Dataset and CNN Evaluation</h3><span class="date">2026</span></div>
+          <p class="place" data-i18n="t31">Undergraduate thesis, Universitas Negeri Manado · Research in progress</p>
+          <p data-i18n="t32">High scores on public brain CT datasets can hide data quality issues and patterns unrelated to clinical diagnosis. I built an evaluation workflow that audits image metadata and visual similarity, groups related images before splitting the data, and compares CNN models under two preprocessing conditions. This is research, not a clinical diagnostic tool.</p>
+          <p class="meta" data-i18n="t33">Python · TensorFlow · Medical image analysis</p>
         </article>
 
         <article class="project">
-          <div class="entry-head"><h3>PRENAMENT: Prenatal Mental Health Screening App</h3><span class="date">2026</span></div>
-          <p class="place">Only IT member, PKM BIMA team · Piloted at Puskesmas Lansot, Tomohon</p>
-          <p>Early screening, mental health education, stress management exercises, and disaster preparedness content for pregnant women in a disaster-prone area near Mount Lokon, with separate access for mothers, Posyandu cadres, and health workers. A screening support tool, not a diagnostic one.</p>
-          <p class="meta">Web application built with AI coding agents</p>
+          <div class="entry-head"><h3 data-i18n="t34">PRENAMENT: Prenatal Mental Health Screening App</h3><span class="date">2026</span></div>
+          <p class="place" data-i18n="t35">Only IT member, PKM BIMA team · Piloted at Puskesmas Lansot, Tomohon</p>
+          <p data-i18n="t36">Early screening, mental health education, stress management exercises, and disaster preparedness content for pregnant women in a disaster-prone area near Mount Lokon, with separate access for mothers, Posyandu cadres, and health workers. A screening support tool, not a diagnostic one.</p>
+          <p class="meta" data-i18n="t37">Web application built with AI coding agents</p>
         </article>
 
         <article class="project">
-          <div class="entry-head"><h3>Hospital Appointment System Prototype</h3><span class="date">2026</span></div>
-          <p class="place">RS Gunung Maria Tomohon · Internship prototype, solo build</p>
-          <p>A hospital homepage, a doctor directory, online appointment booking based on each doctor's weekly schedule, and an admin dashboard for doctors, schedules, slideshows, and news. Demonstrated to the hospital team during my internship.</p>
+          <div class="entry-head"><h3 data-i18n="t38">Hospital Appointment System Prototype</h3><span class="date">2026</span></div>
+          <p class="place" data-i18n="t39">RS Gunung Maria Tomohon · Internship prototype, solo build</p>
+          <p data-i18n="t40">A hospital homepage, a doctor directory, online appointment booking based on each doctor's weekly schedule, and an admin dashboard for doctors, schedules, slideshows, and news. Demonstrated to the hospital team during my internship.</p>
           <p class="meta">Django · MySQL</p>
         </article>
       </section>
 
       <section id="publications" aria-labelledby="publications-title">
-        <h2 id="publications-title">Publications</h2>
+        <h2 id="publications-title" data-i18n="t2">Publications</h2>
         <ol class="pubs">
-          <li>Second author. “Forensic Analysis of Phishing Attacks: Investigative Approach.” <em>Jurnal Teknik Informatika (JUTIF)</em>, 5(4), 631–640, 2024. SINTA-indexed. <a href="https://doi.org/10.52436/1.jutif.2024.5.4.2294" target="_blank" rel="noopener noreferrer">DOI</a></li>
-          <li>Third author. “Design and Implementation of an IoT-Based Temperature and Humidity Monitoring System for Soil and Air using ESP32 on Non-Hydroponic Plants.” <em>Jurnal Sains dan Teknologi (JST), Universitas Pendidikan Ganesha</em>, 14(3), 534–543, 2025. SINTA 3. <a href="https://doi.org/10.23887/jst-undiksha.v14i3.102412" target="_blank" rel="noopener noreferrer">DOI</a></li>
+          <li><span data-i18n="t41">Second author.</span> “Forensic Analysis of Phishing Attacks: Investigative Approach.” <em>Jurnal Teknik Informatika (JUTIF)</em>, 5(4), 631–640, 2024. SINTA-indexed. <a href="https://doi.org/10.52436/1.jutif.2024.5.4.2294" target="_blank" rel="noopener noreferrer">DOI</a></li>
+          <li><span data-i18n="t42">Third author.</span> “Design and Implementation of an IoT-Based Temperature and Humidity Monitoring System for Soil and Air using ESP32 on Non-Hydroponic Plants.” <em>Jurnal Sains dan Teknologi (JST), Universitas Pendidikan Ganesha</em>, 14(3), 534–543, 2025. SINTA 3. <a href="https://doi.org/10.23887/jst-undiksha.v14i3.102412" target="_blank" rel="noopener noreferrer">DOI</a></li>
         </ol>
-        <p>A complete list is available on my <a href="https://scholar.google.com/citations?hl=en&amp;user=cnd0BbwAAAAJ" target="_blank" rel="noopener noreferrer">Google Scholar profile</a>.</p>
-        <p>I also write about building technology for education and health on <a href="https://medium.com/@josuatambanaung" target="_blank" rel="noopener noreferrer">Medium</a>.</p>
+        <p data-i18n="t43">A complete list is available on my <a href="https://scholar.google.com/citations?hl=en&amp;user=cnd0BbwAAAAJ" target="_blank" rel="noopener noreferrer">Google Scholar profile</a>.</p>
+        <p data-i18n="t44">I also write about building technology for education and health on <a href="https://medium.com/@josuatambanaung" target="_blank" rel="noopener noreferrer">Medium</a>.</p>
       </section>
 
       <section id="services" aria-labelledby="services-title">
-        <h2 id="services-title">Services</h2>
-        <p>I take on freelance projects for schools, course centers, and clinics:</p>
+        <h2 id="services-title" data-i18n="t3">Services</h2>
+        <p data-i18n="t45">I take on freelance projects for schools, course centers, and clinics:</p>
         <ul class="plain-list">
-          <li><strong>Profile website</strong>: programs or services, contact form, and location, readable on mobile.</li>
-          <li><strong>Website with online registration</strong>: a registration or appointment form that saves submissions to an admin panel.</li>
-          <li><strong>Student, parent, or patient portal</strong>: logins, progress or schedule views, and an admin dashboard for staff.</li>
+          <li data-i18n="t46"><strong data-i18n="t55">Profile website</strong>: programs or services, contact form, and location, readable on mobile.</li>
+          <li data-i18n="t47"><strong data-i18n="t56">Website with online registration</strong>: a registration or appointment form that saves submissions to an admin panel.</li>
+          <li data-i18n="t48"><strong data-i18n="t57">Student, parent, or patient portal</strong>: logins, progress or schedule views, and an admin dashboard for staff.</li>
         </ul>
-        <p>Each project goes through four steps: understanding how your staff and users work, planning the pages and database, building and testing on desktop and mobile, then deploying and handing over the full source code. Packages are listed on <a href="http://www.fiverr.com/s/61X941N" target="_blank" rel="noopener noreferrer">Fiverr</a>.</p>
+        <p data-i18n="t49">Each project goes through four steps: understanding how your staff and users work, planning the pages and database, building and testing on desktop and mobile, then deploying and handing over the full source code. Ready to start? <a href="#hire">Send me your project details</a>.</p>
+      </section>
+
+      <section id="hire" aria-labelledby="hire-title">
+        <h2 id="hire-title" data-i18n="t5">Hire me</h2>
+        <p data-i18n="t50">I am available for remote, project-based work: websites and web applications for schools, course centers, clinics, and small organizations. Tell me a little about your project and I will reply by email.</p>
+        <form class="hire-form" id="hire-form" novalidate>
+          <div class="field-row">
+            <div class="field"><label for="hf-name" data-i18n="t51">Your name</label><input id="hf-name" name="name" type="text" autocomplete="name" required></div>
+            <div class="field"><label for="hf-org" data-i18n="t52">Organization <span class="optional">(optional)</span></label><input id="hf-org" name="org" type="text" autocomplete="organization"></div>
+          </div>
+          <div class="field-row">
+            <div class="field"><label for="hf-type" data-i18n="t53">Type of project</label>
+              <select id="hf-type" name="type" required>
+                <option value="" data-i18n="t54">Choose one</option>
+                <option data-i18n="t55">Profile website</option>
+                <option data-i18n="t56">Website with online registration</option>
+                <option data-i18n="t57">Student, parent, or patient portal</option>
+                <option data-i18n="t58">Updating an existing website</option>
+                <option data-i18n="t59">Something else</option>
+              </select></div>
+            <div class="field"><label for="hf-time" data-i18n="t60">Timeline</label>
+              <select id="hf-time" name="time">
+                <option value="" data-i18n="t61">Not sure yet</option>
+                <option data-i18n="t62">Within 2 weeks</option>
+                <option data-i18n="t63">Within 1 month</option>
+                <option data-i18n="t64">1 to 3 months</option>
+                <option data-i18n="t65">Flexible</option>
+              </select></div>
+          </div>
+          <div class="field"><label for="hf-msg" data-i18n="t66">About the project</label><textarea id="hf-msg" name="msg" rows="5" required placeholder="What should the website do, and who will use it?" data-i18n-ph="ph"></textarea></div>
+          <p class="form-error" id="hf-error" role="alert" hidden></p>
+          <div class="form-actions">
+            <button type="submit" class="btn" data-i18n="t67">Send by email</button>
+            <span class="form-note" data-i18n="t68">Opens your email app with the message ready to send to josuatambanaung@gmail.com.</span>
+          </div>
+        </form>
+        <p class="hire-alt" data-i18n="t69">Prefer a fixed package? Order through <a href="http://www.fiverr.com/s/61X941N" target="_blank" rel="noopener noreferrer">Fiverr</a>.</p>
       </section>
 
       <section id="contact" aria-labelledby="contact-title">
-        <h2 id="contact-title">Contact</h2>
-        <p>For projects or collaboration, email me at <a href="mailto:josuatambanaung@gmail.com">josuatambanaung@gmail.com</a> or reach me on <a href="https://www.linkedin.com/in/josua-setdefit-tambanaung-a8951b314" target="_blank" rel="noopener noreferrer">LinkedIn</a>.</p>
+        <h2 id="contact-title" data-i18n="t4">Contact</h2>
+        <p data-i18n="t70">For collaboration or other questions, email me at <a href="mailto:josuatambanaung@gmail.com">josuatambanaung@gmail.com</a> or reach me on <a href="https://www.linkedin.com/in/josua-setdefit-tambanaung-a8951b314" target="_blank" rel="noopener noreferrer">LinkedIn</a>.</p>
       </section>
     </main>
   </div>
