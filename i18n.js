@@ -1,5 +1,6 @@
 // Terjemahan Bahasa Indonesia. Teks Inggris ada langsung di index.html.
 window.GH_ID = {
+ "rs": "Django · MySQL — <a href=\"https://github.com/B4ks0/rsgmt\" target=\"_blank\" rel=\"noopener noreferrer\">Kode sumber</a>",
  "t0": "Langsung ke konten",
  "t1": "Proyek",
  "t2": "Publikasi",
