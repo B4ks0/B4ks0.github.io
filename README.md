@@ -2,13 +2,9 @@
 
 A minimal, academic-style personal site built with HTML, CSS, and a small amount of JavaScript. It is ready for GitHub Pages.
 
-## Add a profile photo
+## Profile photo
 
-The sidebar shows the initials "JT". To use a photo, save a square image as `assets/profile.jpg` and replace `<div class="avatar" aria-hidden="true">JT</div>` in `index.html` with:
-
-```html
-<img class="avatar" src="assets/profile.jpg" alt="Josua Setdefit Tambanaung">
-```
+The photo in the sidebar and in the printed CV is `assets/profile.jpg` (square, 480 × 480). Replace that file to change it.
 
 ## Publish with GitHub Pages
 

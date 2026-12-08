@@ -136,3 +136,6 @@ p{margin:0 0 1.1em}
 }
 .nav{align-items:center}
 @media print{.cv-head h1{font-size:17pt}}
+img.avatar{display:block;object-fit:cover;background:#eee}
+@media print{.cv-photo.print-only{display:block;float:right;width:24mm;height:24mm;object-fit:cover;border-radius:2mm;margin:0 0 4mm 6mm}.cv-contact{margin-right:30mm}}
+@media(max-width:700px){.site-title{font-size:.92rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}}
