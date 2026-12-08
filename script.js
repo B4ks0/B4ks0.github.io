@@ -21,15 +21,9 @@ if (menuButton && navigation) {
     if (event.key === 'Escape') closeMenu();
   });
   document.addEventListener('click', (event) => {
-    if (!event.target.closest('.header-inner')) closeMenu();
+    if (!event.target.closest('.masthead-inner')) closeMenu();
   });
 }
 
 const year = document.querySelector('#year');
 if (year) year.textContent = new Date().getFullYear();
-
-for (const image of document.querySelectorAll('.project-media img')) {
-  const showPlaceholder = () => { image.hidden = true; };
-  image.addEventListener('error', showPlaceholder);
-  if (image.complete && image.naturalWidth === 0) showPlaceholder();
-}
