@@ -34,7 +34,7 @@ window.GH_ID = {
  "t30": "Evaluasi Dataset CT Otak dan Model CNN",
  "t31": "Skripsi, Universitas Negeri Manado · Penelitian sedang berjalan",
  "t32": "Skor tinggi pada dataset CT otak publik bisa menyembunyikan masalah kualitas data dan pola yang tidak berkaitan dengan diagnosis klinis. Saya membangun alur evaluasi yang mengaudit metadata dan kemiripan visual citra, mengelompokkan citra yang saling terkait sebelum data dibagi, lalu membandingkan model CNN pada dua kondisi prapemrosesan. Ini penelitian, bukan alat diagnosis klinis.",
- "t33": "Python · TensorFlow · Analisis citra medis",
+ "t33": "Python · TensorFlow · Analisis citra medis — <a href=\"https://www.kaggle.com/code/zetdevid/brain-ct-dataset-audit-and-cnn-evaluation\" target=\"_blank\" rel=\"noopener noreferrer\">Notebook di Kaggle</a>",
  "t34": "PRENAMENT: Aplikasi Skrining Kesehatan Mental Ibu Hamil",
  "t35": "Satu-satunya anggota TI, tim PKM BIMA · Diujicobakan di Puskesmas Lansot, Tomohon",
  "t36": "Skrining dini, edukasi kesehatan mental, latihan manajemen stres, dan materi kesiapsiagaan bencana untuk ibu hamil di wilayah rawan bencana dekat Gunung Lokon, dengan akses terpisah untuk ibu, kader Posyandu, dan tenaga kesehatan. Alat bantu skrining, bukan alat diagnosis.",
